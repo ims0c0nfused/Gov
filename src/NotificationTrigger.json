@@ -1,0 +1,6 @@
+{
+  "trigger": "user_signup",
+  "channel": "email",
+  "template": "welcome_email",
+  "enabled": true
+}

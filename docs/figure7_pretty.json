@@ -1,0 +1,31 @@
+﻿{
+    "contracts":  [
+                      {
+                          "id":  "C-1023",
+                          "title":  "Lunar Research Module",
+                          "agency":  "NASA",
+                          "status":  "Open",
+                          "value":  12000000,
+                          "deadline":  "2025-11-15",
+                          "lastUpdated":  "2025-10-05"
+                      },
+                      {
+                          "id":  "C-1045",
+                          "title":  "Secure Communications Upgrade",
+                          "agency":  "DoD",
+                          "status":  "Closed",
+                          "value":  5000000,
+                          "deadline":  "2025-09-30",
+                          "lastUpdated":  "2025-09-28"
+                      },
+                      {
+                          "id":  "C-2001",
+                          "title":  "Infrastructure Upgrade",
+                          "agency":  "Department of Transportation",
+                          "status":  "Active",
+                          "value":  2500000,
+                          "deadline":  "2025-11-15",
+                          "lastUpdated":  "2025-10-01"
+                      }
+                  ]
+}
